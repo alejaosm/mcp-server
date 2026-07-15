@@ -1,4 +1,4 @@
-# mcp-server
+# MCP Server LAB
 Laboratory Create your first MCP Server with AWS architecture
 
 
