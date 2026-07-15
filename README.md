@@ -179,7 +179,7 @@ ENTRYPOINT ["java", "-jar", "app.jar"]
 
 ---
 
-## 4 y 6. Paso a paso: Cómo desplegar desde tu máquina Local a ECR y EKS
+## 4. Paso a paso: Cómo desplegar desde tu máquina Local a ECR y EKS
 
 ### Requisitos en tu PC
 
@@ -227,7 +227,7 @@ aws eks update-kubeconfig --region us-east-2 --name lab-mcp-cluster
 
 ---
 
-## 5 y 7. Recursos K8s y Configuración del Ingress (Exposición a Internet)
+## 5. Recursos K8s y Configuración del Ingress (Exposición a Internet)
 
 Para exponer de forma ágil el servicio, utilizaremos el **AWS Load Balancer Controller** o, de manera aún más nativa para laboratorios sin instalar controladores externos, un Service de tipo **LoadBalancer** (creará un Classic o Network Load Balancer automáticamente en tu cuenta de AWS).
 
@@ -292,7 +292,7 @@ kubectl get svc mcp-server-service -w
 
 ---
 
-## 8. Configuración de Amazon Bedrock AgentCore Gateway
+## 6. Configuración de Amazon Bedrock AgentCore Gateway
 
 El **AgentCore Gateway** permite registrar este endpoint HTTP externo como un Endpoint MCP compatible dentro de tu entorno de agentes de Bedrock.
 
